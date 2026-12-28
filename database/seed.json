@@ -1,0 +1,173 @@
+{
+  "articles": [
+    {
+      "id": "a1",
+      "topic": "Technology",
+      "region": "India",
+      "source": "NewsLens Demo Desk",
+      "title": "Chandrayaan-3: a milestone in lunar exploration",
+      "summary": "An explainer looks at the mission’s landing and scientific objectives. Historical training scenario, not a current headline.",
+      "date": "2026-12-28",
+      "tone": "Positive",
+      "event": "Space exploration",
+      "link": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "id": "a2",
+      "topic": "Science",
+      "region": "Global",
+      "source": "NewsLens Demo Wire",
+      "title": "Why the Moon matters to Earth",
+      "summary": "An educational overview of Earth’s natural satellite and observational science.",
+      "date": "2026-12-28",
+      "tone": "Neutral",
+      "event": "Space exploration",
+      "link": "https://spaceplace.nasa.gov/all-about-the-moon/en/"
+    },
+    {
+      "id": "a3",
+      "topic": "Culture",
+      "region": "Europe",
+      "source": "NewsLens Demo Culture",
+      "title": "Tracing the history of the Mona Lisa",
+      "summary": "A museum-based example of how art attribution can be checked against collection records.",
+      "date": "2026-12-27",
+      "tone": "Neutral",
+      "event": "Museum collections",
+      "link": "https://collections.louvre.fr/en/ark%3A/53355/cl010062370"
+    },
+    {
+      "id": "a4",
+      "topic": "Technology",
+      "region": "India",
+      "source": "NewsLens Demo Research",
+      "title": "Research data provides new paths for lunar study",
+      "summary": "A sample analysis of the scientific data announcement from ISRO.",
+      "date": "2026-12-27",
+      "tone": "Positive",
+      "event": "Space exploration",
+      "link": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "id": "a5",
+      "topic": "Science",
+      "region": "Global",
+      "source": "NewsLens Demo Wire",
+      "title": "How to verify planetary facts online",
+      "summary": "A classroom example of evidence evaluation and source transparency.",
+      "date": "2026-12-26",
+      "tone": "Neutral",
+      "event": "Evidence literacy",
+      "link": "https://science.nasa.gov/earth/facts/"
+    },
+    {
+      "id": "a6",
+      "topic": "Education",
+      "region": "India",
+      "source": "NewsLens Demo Desk",
+      "title": "Students investigate the difference between claims and opinions",
+      "summary": "A fictional editorial learning exercise about critical reading.",
+      "date": "2026-12-26",
+      "tone": "Positive",
+      "event": "Evidence literacy",
+      "link": ""
+    },
+    {
+      "id": "a7",
+      "topic": "Business",
+      "region": "Global",
+      "source": "NewsLens Demo Research",
+      "title": "Analysts debate conflicting economic forecasts",
+      "summary": "Synthetic teaching scenario: forecasts can use different assumptions and time horizons.",
+      "date": "2026-12-25",
+      "tone": "Mixed",
+      "event": "Economic outlook",
+      "link": ""
+    },
+    {
+      "id": "a8",
+      "topic": "Politics",
+      "region": "India",
+      "source": "NewsLens Demo Wire",
+      "title": "Public policy debate draws competing interpretations",
+      "summary": "Fictional neutral training item examining how framing changes emphasis; no real person or party is named.",
+      "date": "2026-12-25",
+      "tone": "Mixed",
+      "event": "Policy debate",
+      "link": ""
+    },
+    {
+      "id": "a9",
+      "topic": "Environment",
+      "region": "Global",
+      "source": "NewsLens Demo Desk",
+      "title": "Researchers discuss climate data quality",
+      "summary": "Synthetic newsroom item demonstrating how to compare evidence and uncertainty.",
+      "date": "2026-12-24",
+      "tone": "Neutral",
+      "event": "Environment",
+      "link": ""
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-1",
+      "topic": "Science",
+      "source": "NASA Space Place",
+      "title": "All about the Moon",
+      "url": "https://spaceplace.nasa.gov/all-about-the-moon/en/",
+      "text": "Earth has one natural satellite, the Moon. It orbits Earth.",
+      "keywords": [
+        "earth",
+        "moon",
+        "satellite"
+      ]
+    },
+    {
+      "id": "ev-2",
+      "topic": "Culture",
+      "source": "Musée du Louvre",
+      "title": "Mona Lisa — collection record",
+      "url": "https://collections.louvre.fr/en/ark%3A/53355/cl010062370",
+      "text": "The Louvre attributes the Mona Lisa to Leonardo da Vinci and records it as part of its collection.",
+      "keywords": [
+        "mona",
+        "lisa",
+        "painting",
+        "leonardo",
+        "rembrandt",
+        "louvre"
+      ]
+    },
+    {
+      "id": "ev-3",
+      "topic": "Technology",
+      "source": "ISRO",
+      "title": "Release of Chandrayaan-3 science data",
+      "url": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html",
+      "text": "ISRO records that the Chandrayaan-3 lander touched down on the Moon on 23 August 2023.",
+      "keywords": [
+        "chandrayaan",
+        "moon",
+        "landing",
+        "landed",
+        "isro",
+        "2023",
+        "august"
+      ]
+    },
+    {
+      "id": "ev-4",
+      "topic": "Science",
+      "source": "NASA",
+      "title": "Earth facts",
+      "url": "https://science.nasa.gov/earth/facts/",
+      "text": "Earth is the third planet from the Sun.",
+      "keywords": [
+        "earth",
+        "planet",
+        "sun"
+      ]
+    }
+  ]
+}

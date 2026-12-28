@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {verify,compare,sentiment,recommend,articles} from '../public/engine.js';
+test('support and contradiction with evidence',()=>{assert.equal(verify('Earth has one natural satellite, the Moon.').items[0].verdict,'Supported');assert.equal(verify('The Mona Lisa was painted by Rembrandt.').items[0].verdict,'Contradicted')});
+test('unknown claims abstain',()=>assert.equal(verify('An unknown chemical cures every disease.').items[0].verdict,'Insufficient evidence'));
+test('negated claims abstain',()=>assert.equal(verify('Earth does not have one moon.').items[0].verdict,'Insufficient evidence'));
+test('sources have valid official links',()=>{let r=verify('Chandrayaan-3 landed on 23 August 2023.');assert.equal(r.items[0].verdict,'Supported');assert.match(r.items[0].evidence[0].url,/^https:/)});
+test('comparison and recommendations',()=>{assert.equal(compare('moon earth','moon earth').similarity,100);assert.equal(recommend(['Science'])[0].topic,'Science');assert.equal(recommend([]).length,articles.length)});
+test('sentiment trained model returns a class',()=>{assert.equal(sentiment('excellent progress and success').label,'Positive');assert.equal(sentiment('crisis risk failure').label,'Negative')});
+test('related words are insufficient for arbitrary claims',()=>assert.equal(verify('Chandrayaan-3 was destroyed on 23 August 2023.').items[0].verdict,'Insufficient evidence'));
+import {catalog,health} from '../database/catalog.js';
+import {parseRSS} from '../database/feeds.js';
+test('SQLite catalog contains seeded records',()=>{assert.deepEqual(health(),{articles:9,evidence:4});assert.equal(catalog().articles.length,9)});
+test('RSS parser validates URL host and strips markup',()=>{const xml='<rss><channel><item><title><![CDATA[Sample <i>title</i>]]></title><link>https://www.bbc.com/news/example</link><pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate></item><item><title>Bad</title><link>https://unknown.example/foo</link></item></channel></rss>';assert.equal(parseRSS(xml,{source:'BBC',hosts:['www.bbc.com']}).length,1)});
